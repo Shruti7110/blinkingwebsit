@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blink Reminder - Protect Your Eyes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="eye-icon">👁️</div>
+            <h1 class="title">Blink Reminder</h1>
+            <p class="subtitle">Take care of your eyes while you work</p>
+        </header>
+
+        <main class="main-content">
+            <div class="card">
+                <div class="input-group">
+                    <label for="interval" class="label">Reminder Interval</label>
+                    <div class="input-wrapper">
+                        <input 
+                            type="number" 
+                            id="interval" 
+                            min="1" 
+                            max="120" 
+                            value="15" 
+                            class="input"
+                        >
+                        <span class="unit">minutes</span>
+                    </div>
+                </div>
+
+                <button id="toggleBtn" class="btn btn-start">
+                    <span class="btn-icon">▶</span>
+                    <span class="btn-text">Start Reminders</span>
+                </button>
+
+                <div id="status" class="status">
+                    <div class="status-indicator"></div>
+                    <span class="status-text">Ready to start</span>
+                </div>
+
+                <div id="timer" class="timer hidden">
+                    Next reminder in: <span id="countdown" class="countdown-text">--:--</span>
+                </div>
+            </div>
+
+            <div class="tips-section">
+                <h2 class="tips-title">Why Blinking Matters</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">💧</div>
+                        <p>Regular blinking keeps your eyes moist and prevents dryness</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">😌</div>
+                        <p>Reduces eye strain from prolonged screen time</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">🎯</div>
+                        <p>Helps maintain focus and productivity throughout the day</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>💙 Made with care for your eye health</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
